@@ -33,7 +33,11 @@ CHECKLIST FOR THIS PAGE:
 <div class="about-section" markdown>
 <div class="about-text" markdown>
 
-I am an aspiring Geospatial Professional pursuing an MSc in Applied Geoinformatics at Paris Lodron Universität Salzburg. With expertise in GIS, remote sensing, spatial analysis, and geospatial programming, I work at the intersection of geography and data to transform complex spatial information into meaningful insights. My experience includes satellite and drone data processing, cartographic visualization, spatial database management, and geospatial analytics. As I continue to expand my capabilities in GeoAI, deep learning, and advanced remote sensing, I remain committed to leveraging geospatial technology to address real-world challenges and support informed decision-making.
+I didn’t plan on becoming a **Geospatial Developer** until the final semester of my Geography degree in 2024, when I took my first GIS and Remote Sensing class and got completely changed my direction from pure Geography.
+
+*Since then, it’s been a fast track. I spent the next year self-teaching everything I could get my hands on, also completed a **diploma in Geoinformatics, internships and outreach programmes with Space Application Centre** in my city for real-world projects and where I got into drones, LiDAR, and 3D terrain mapping, etc. and eventually packed my bags for Salzburg, Austria.*
+
+*Now, I’m doing my MSc in Applied Geoinformatics at Paris Lodron University of Salzburg **(Z_GIS)**, shifting from desktop mapping to Python-driven Earth Observation, spatial stats, and cloud-native data cubes.*
 
 </div>
 
@@ -59,17 +63,17 @@ I am an aspiring Geospatial Professional pursuing an MSc in Applied Geoinformati
 
     ---
 
-    - QGIS, ArcGIS Pro & Online
+    - QGIS, ArcGIS Pro, Online
     - ErdasImagine, AutoCAD Map
     - Multispectral and SAR image analysis
-    - Cloud Native Geospatial (COG, STAC, Zarr)
+    - Cloud Native Geospatial (COGs, STAC, Zarr)
 
 -   :material-code-braces:{ .lg .middle } **Programming**
 
     ---
 
-    - Python — NumPy, Pandas, Matplotlib, Seaborn, GeoPandas, Rasterio, XArray
-    - R — sf, terra, ggplot2
+    - Python — NumPy, Pandas, Matplotlib, Seaborn, Shapely, pyproj, GeoPandas, Rasterio, XArray, STAC, planetary-computer, Plotly, OSMmnx, dask
+    - R — sf, terra, ggplot2    
     - Google Earth Engine, geemap
     - SQL
 
@@ -77,16 +81,15 @@ I am an aspiring Geospatial Professional pursuing an MSc in Applied Geoinformati
 
     ---
 
-    - Supervised classification — Random Forest, XGBoost
-    - Deep learning for image segmentation — U-Net, SAM [pending]
-    - scikit-learn, PyTorch, TensorFlow
+    - Supervised & Unsupervised classification
+    - scikit-learn, PyTorch
     - Object detection in satellite imagery 
 
 -   :material-earth:{ .lg .middle } **Web Mapping & Data**
 
     ---
 
-    - Leaflet.js, Folium, MapLibre GL JS 
+    - Leaflet, Folium, MapLibre 
     - Data formats — GeoTIFF, GeoParquet, NetCDF
     - Streamlit for data-driven web apps
 
@@ -94,17 +97,20 @@ I am an aspiring Geospatial Professional pursuing an MSc in Applied Geoinformati
 
     ---
 
-    - PostgreSQL + PostGIS [*]
-    - Cloud storage: AWS S3, Google Cloud Storage [*]
+    - GeoServer
+    - PostgreSQL + PostGIS 
+    - Cloud storage: AWS S3, Google Cloud Storage 
     - Data formats: GeoJSON, GeoTIFF, NetCDF, Zarr, GeoParquet
 
 -   :material-airplane:{ .lg .middle } **Drone / UAV Data Processing**
 
     ---
 
-    - Mission planning and flight operations
+    - Drone Mission planning and flight operations
     - Photogrammetry: Agisoft Metashape, OpenDroneMap
     - Point cloud classification: Bentley Microstation
+    - Drone Processing: Agisoft, Pix4D
+
 </div>
 
 ---

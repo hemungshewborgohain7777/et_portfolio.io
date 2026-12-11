@@ -59,8 +59,7 @@ A GIS-based Weighted Overlay Analysis of flood susceptibility in Kaziranga Natio
 
 **[Drone Processing](Drone-Processing.md)**
 
-[YOUR PROJECT DESCRIPTION — one or two sentences: what you did, what data you used,
-and what you found or built.]
+Processed drone imagery from Assam, Switzerland, and Karnataka in Pix4D into elevation models and orthomosaics, then draped them in ArcScene for 3D terrain visualisation.
 
 `Pix4D` `Digital Surface Model` `3D Visualisation`
 

@@ -15,7 +15,8 @@ CHECKLIST FOR THIS PAGE:
 
 ## Book Publication
 
-1. Hemungshew Borgohain ([2025]). "Flood Susceptibility Mapping of Kaziranga National Park Using GIS-Based Multi-Criteria Weighted Overlay Analysis" *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
+1. Hemungshew Borgohain (2025). *"Flood Susceptibility Mapping of Kaziranga National Park Using GIS-Based Multi-Criteria Weighted Overlay Analysis"*
+ <!-- *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL] -->
 
 <!-- ## Journal Articles
 
@@ -37,14 +38,14 @@ CHECKLIST FOR THIS PAGE:
 
 ## Theses
 
-- Hemungshew Borgohain ([YEAR]). *Delineation of Catchment Area of Batha Ubhati Outlet Using QGIS 3.16.0.*. BSc.(H) Geogaphy thesis. Assam Royal Global University.
+- Hemungshew Borgohain (2025). *"Delineation of Catchment Area of Batha Ubhati Outlet Using QGIS 3.16.0."*. BSc.(H) Geogaphy thesis. Assam Royal Global University.
 
 ---
 
-## Reports & Technical Documents
+<!-- ## Reports & Technical Documents
 
-- [YOUR NAME] et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available]
+- [YOUR NAME] et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available] -->
 
----
+<!-- --- -->
 
-*For citation counts and a full list, see [Google Scholar](https://scholar.google.com) or [ResearchGate](https://www.researchgate.net).*
+<!-- *For citation counts and a full list, see [Google Scholar](https://scholar.google.com) or [ResearchGate](https://www.researchgate.net).* -->
