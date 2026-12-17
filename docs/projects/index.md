@@ -19,7 +19,7 @@ A selection of my geospatial projects. Click any card to see the full write-up.
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/salzburg_ndvi.png)
+![](../assets/images/Salzburg.png)
 
 **[Cloud-Native Sentinel-2 Workflow: Salzburg](Cloud-Native-Sentinel2.md)**
 
