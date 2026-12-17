@@ -21,7 +21,7 @@ A selection of my geospatial projects. Click any card to see the full write-up.
 <div class="project-card" markdown>
 ![](../assets/images/Salzburg.png)
 
-**[Cloud-Native Sentinel-2 Workflow: Salzburg](Cloud-Native-Sentinel2.md)**
+**[Cloud-Native Sentinel-2 Workflow: Salzburg](Cloud_Native_Sentinel2_Salzburg.ipynb)**
 
 A cloud-native Earth observation pipeline for Salzburg, Austria. Sentinel-2 scenes were found through a STAC API, loaded lazily into an Xarray data cube, stored as Zarr, and used to derive a false-colour composite and NDVI vegetation map.
 
@@ -53,6 +53,20 @@ A GIS-based Weighted Overlay Analysis of flood susceptibility in Kaziranga Natio
 
 [View Project →](Flood-Susceptibility.md){ .md-button }
 </div>
+
+
+<div class="project-card" markdown>
+![](../assets/images/lidar2.png)
+
+**[Point-Cloud Classification](point_cloud.md)**
+
+Classified an aerial LiDAR point cloud of a power-line corridor into ground, vegetation, towers, wires and buildings using MicroStation and TerraScan, then generated a DEM and 2 m / 10 m contours from the ground points in TerraModel.
+
+`TerraModel` `TerraScan` `Microstation` `PointCloud` `DEM` `Contour`
+
+[View Project →](point_cloud.md){ .md-button }
+</div>
+
 
 <div class="project-card" markdown>
 ![](../assets/images/drone.png)

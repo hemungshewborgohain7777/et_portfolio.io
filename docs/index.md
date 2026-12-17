@@ -82,8 +82,8 @@ I didn’t plan on becoming a **Geospatial Developer** until the final semester 
     ---
 
     - Supervised & Unsupervised classification
-    - scikit-learn, PyTorch
-    - Object detection in satellite imagery 
+    - scikit-learn
+    - Object detection in satellite imagery *
 
 -   :material-earth:{ .lg .middle } **Web Mapping & Data**
 
@@ -98,7 +98,6 @@ I didn’t plan on becoming a **Geospatial Developer** until the final semester 
     ---
 
     - GeoServer
-    - PostgreSQL + PostGIS 
     - Cloud storage: AWS S3, Google Cloud Storage 
     - Data formats: GeoJSON, GeoTIFF, NetCDF, Zarr, GeoParquet
 
