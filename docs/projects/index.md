@@ -19,15 +19,15 @@ A selection of my geospatial projects. Click any card to see the full write-up.
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/guwahati_ndvi.png)
+![](../assets/images/salzburg_ndvi.png)
 
-**[Cloud-Native Sentinel-2 Workflow: Guwahati](Cloud-Native-Sentinel2.md)**
+**[Cloud-Native Sentinel-2 Workflow: Salzburg](Cloud-Native-Sentinel2.md)**
 
-A cloud-native Earth observation pipeline for Guwahati, Assam. Sentinel-2 scenes were found through a STAC API, loaded lazily into an Xarray data cube, stored as Zarr, and used to derive a false-colour composite and NDVI vegetation map.
+A cloud-native Earth observation pipeline for Salzburg, Austria. Sentinel-2 scenes were found through a STAC API, loaded lazily into an Xarray data cube, stored as Zarr, and used to derive a false-colour composite and NDVI vegetation map.
 
 `STAC` `Xarray` `Zarr` `Sentinel-2` `NDVI` `Python`
 
-[View Project →](Cloud_Native_Sentinel2_Guwahati.ipynb){ .md-button }
+[View Project →](Cloud_Native_Sentinel2_Salzburg.ipynb){ .md-button }
 </div>
 
 <div class="project-card" markdown>
