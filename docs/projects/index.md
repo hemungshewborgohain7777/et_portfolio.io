@@ -31,31 +31,6 @@ A cloud-native Earth observation pipeline for Salzburg, Austria. Sentinel-2 scen
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/world.png)
-
-**[World Population Mapping](World_Population_Mapping.ipynb)**
-
-Mapped 2024 country-level population and population density worldwide by joining World Bank population data to world country boundaries. The density map on a logarithmic scale shows that Malta and Bangladesh are the most densely populated countries.
-
-`jupyter` `geopandas` `pandas` `matplotlib` `request`
-
-[View Project →](World_Population_Mapping.ipynb){ .md-button }
-</div>
-
-<div class="project-card" markdown>
-![](../assets/images/kazirangaflood.png)
-
-**[Flood Susceptibility Mapping of Kaziranga National Park](Flood-Susceptibility.md)**
-
-A GIS-based Weighted Overlay Analysis of flood susceptibility in Kaziranga National Park, Assam. Six terrain, hydrological, climatic and land cover layers from 2017 were combined into a single index and classified into four susceptibility zones.
-
-`Weighted Overlay` `ArcMap` `Google Earth Engine` `Flood Mapping`
-
-[View Project →](Flood-Susceptibility.md){ .md-button }
-</div>
-
-
-<div class="project-card" markdown>
 ![](../assets/images/lidar2.png)
 
 **[Point-Cloud Classification](point_cloud.md)**
@@ -73,13 +48,36 @@ Classified an aerial LiDAR point cloud of a power-line corridor into ground, veg
 
 **[LULC Classification: Salzburg (2024)](kazi.md)**
 
-Performed a supervised Land Use / Land Cover (LULC) classification of Salzburg, Austria using cloud-filtered Sentinel-2 Level-2A imagery (2023–2024) and a 100-tree Random Forest classifier in Google Earth Engine, mapping dense vegetation, waterbody, settlement, grassland, and agriculture with an interactive satellite-basemap web app.
+Supervised LULC classification of Salzburg using Sentinel-2 imagery (2023–2024) and a Random Forest classifier in Google Earth Engine, published as an interactive web app.
 
 `Google Earth Engine` `Sentinel-2` `Random Forest` `LULC` `Remote Sensing` `JavaScript`
 
 [View Project →](kazi.md){ .md-button }
 </div>
 
+<div class="project-card" markdown>
+![](../assets/images/kazirangaflood.png)
+
+**[Flood Susceptibility Mapping of Kaziranga National Park](Flood-Susceptibility.md)**
+
+A GIS-based Weighted Overlay Analysis of flood susceptibility in Kaziranga National Park, Assam. Six terrain, hydrological, climatic and land cover layers from 2017 were combined into a single index and classified into four susceptibility zones.
+
+`Weighted Overlay` `ArcMap` `Google Earth Engine` `Flood Mapping`
+
+[View Project →](Flood-Susceptibility.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![](../assets/images/world.png)
+
+**[World Population Mapping](World_Population_Mapping.ipynb)**
+
+Mapped 2024 country-level population and population density worldwide by joining World Bank population data to world country boundaries. The density map on a logarithmic scale shows that Malta and Bangladesh are the most densely populated countries.
+
+`jupyter` `geopandas` `pandas` `matplotlib` `request`
+
+[View Project →](World_Population_Mapping.ipynb){ .md-button }
+</div>
 
 <div class="project-card" markdown>
 ![](../assets/images/drone.png)
