@@ -623,6 +623,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#key-observations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Observations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limitations-next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitations &amp; Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -645,21 +667,20 @@
 <hr />
 <h2 id="interactive-map">Interactive Map</h2>
 <p><iframe
-  src="YOUR_SALZBURG_APP_URL"
+  src="https://ee-hypeets.projects.earthengine.app/view/salzburglulc"
   width="100%"
   height="550"
   style="border: 0; border-radius: 8px;"
-  loading="lazy"
   allowfullscreen>
 </iframe>
 </p>
-<p><a href="YOUR_SALZBURG_APP_URL" rel="noopener" target="_blank">Open Fullscreen App ↗</a></p>
+<p><a href="https://ee-hypeets.projects.earthengine.app/view/salzburglulc" rel="noopener" target="_blank">Open Fullscreen App ↗</a></p>
 <hr />
 <h2 id="project-overview">Project Overview</h2>
 <ul>
 <li><strong>Area of Interest (AOI):</strong> Salzburg (<code>ADM2_NAME = 'Salzburg'</code> from <code>FAO/GAUL/2015/level2</code>)</li>
 <li><strong>Dataset:</strong> Sentinel-2 MSI Level-2A (<code>2023-01-01</code> to <code>2024-01-01</code>, filtered to <code>&lt; 1%</code> <code>CLOUDY_PIXEL_PERCENTAGE</code>)</li>
-<li><strong>Composite:</strong> Median composite clipped to the Salzburg boundary (also displayed as a False Colour Composite using bands <code>B8</code>, <code>B4</code>, <code>B3</code>)</li>
+<li><strong>Composite:</strong> Median composite clipped to the Salzburg boundary, displayed alongside a False Colour Composite (<code>B8</code>, <code>B4</code>, <code>B3</code>)</li>
 <li><strong>Algorithm:</strong> Random Forest (<code>ee.Classifier.smileRandomForest(100)</code>) trained at <code>10 m</code> spatial resolution</li>
 <li><strong>Input Bands:</strong> <code>B2</code>, <code>B3</code>, <code>B4</code>, <code>B5</code>, <code>B6</code>, <code>B7</code> (Blue, Green, Red, Red Edge 1–3)</li>
 <li><strong>Basemap:</strong> Satellite (<code>Map.setOptions('SATELLITE')</code>)</li>
@@ -707,10 +728,24 @@
 <ol>
 <li><strong>Boundary &amp; Basemap Setup:</strong> Filtered the administrative boundary for Salzburg, centered the map on the AOI, and set the default basemap to <code>SATELLITE</code>.</li>
 <li><strong>Imagery Filtering &amp; Compositing:</strong> Filtered Sentinel-2 scenes from <code>2023-01-01</code> to <code>2024-01-01</code> with less than <code>1%</code> cloud cover and generated a clipped median composite.</li>
-<li><strong>Training Data &amp; Sampling:</strong> Merged manually digitized training geometries (<code>DenseVegetation</code>, <code>Waterbody</code>, <code>Settlement</code>, <code>Grassland</code>, <code>Agriculture</code>) and sampled spectral bands (<code>B2</code>–<code>B7</code>) at <code>10 m</code> scale.</li>
-<li><strong>Model Training &amp; Classification:</strong> Trained a 100-tree <code>smileRandomForest</code> classifier and applied it across the composite image.</li>
-<li><strong>Cartographic UI:</strong> Added an in-app title, legend panel, approximate scale indicator, and north arrow for standalone viewing.</li>
+<li><strong>Training Data &amp; Sampling:</strong> Merged <code>15</code> manually digitized training features per class (<code>DenseVegetation</code>, <code>Waterbody</code>, <code>Settlement</code>, <code>Grassland</code>, <code>Agriculture</code>) and sampled spectral bands (<code>B2</code>–<code>B7</code>) at <code>10 m</code> scale.</li>
+<li><strong>Model Training &amp; Classification:</strong> Trained a 100-tree <code>smileRandomForest</code> classifier and classified the composite image.</li>
+<li><strong>Cartographic UI:</strong> Added an in-app title (<code>LULC Map of Salzburg (2024)</code>), legend panel, approximate scale indicator (<code>1:30,000</code>), and north arrow (<code>▲ N</code>).</li>
 </ol>
+<hr />
+<h2 id="key-observations">Key Observations</h2>
+<ul>
+<li><strong>Visual Cross-Check with FCC:</strong> Adding the <code>FCC_Salzburg</code> (<code>B8</code>, <code>B4</code>, <code>B3</code>) layer lets visitors toggle between the false-colour composite and the classified output to inspect land-cover boundaries against the satellite basemap.</li>
+<li><strong>Spatial Pattern:</strong> <code>Settlement</code> clusters across the central valley and built-up corridors, framed by <code>Grassland</code> and <code>Agriculture</code>, while <code>DenseVegetation</code> dominates the outer forested areas.</li>
+</ul>
+<hr />
+<h2 id="limitations-next-steps">Limitations &amp; Next Steps</h2>
+<ul>
+<li><strong>No Quantitative Validation Yet:</strong> The current script classifies the full training set directly without a holdout split. Adding a <strong>70/30 train–test split</strong>, confusion matrix, Overall Accuracy, and Kappa coefficient would provide formal accuracy metrics.</li>
+<li><strong>Training Sample Size:</strong> Expanding beyond <code>15</code> features per class—especially along mixed urban edges—would help reduce local misclassification.</li>
+<li><strong>Export Resolution:</strong> The commented-out <code>Export.image.toDrive</code> block is currently set to <code>scale: 30</code> (with <code>fileFormat: 'GeoTIFF'</code>); switching it to <code>scale: 10</code> would match the Sentinel-2 sampling resolution for post-processing in QGIS.</li>
+<li><strong>Static Scale Label:</strong> The <code>Scale: 1:30,000 (Approx)</code> UI label is fixed text and does not dynamically update when zooming in the interactive app.</li>
+</ul>
 
 
 
