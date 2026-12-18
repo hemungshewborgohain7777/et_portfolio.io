@@ -69,6 +69,19 @@ Classified an aerial LiDAR point cloud of a power-line corridor into ground, veg
 
 
 <div class="project-card" markdown>
+![](../assets/images/lulc_salz.png)
+
+**[LULC Classification: Salzburg (2024)](kazi.md)**
+
+Performed a supervised Land Use / Land Cover (LULC) classification of Salzburg, Austria using cloud-filtered Sentinel-2 Level-2A imagery (2023–2024) and a 100-tree Random Forest classifier in Google Earth Engine, mapping dense vegetation, waterbody, settlement, grassland, and agriculture with an interactive satellite-basemap web app.
+
+`Google Earth Engine` `Sentinel-2` `Random Forest` `LULC` `Remote Sensing` `JavaScript`
+
+[View Project →](kazi.md){ .md-button }
+</div>
+
+
+<div class="project-card" markdown>
 ![](../assets/images/drone.png)
 
 **[Drone Processing](Drone-Processing.md)**
