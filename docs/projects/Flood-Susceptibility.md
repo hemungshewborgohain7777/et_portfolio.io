@@ -1,3 +1,7 @@
+---
+hide:
+  - navigation
+---
 # Flood Susceptibility Mapping of Kaziranga National Park Using Weighted Overlay Analysis
 
 ![Project overview image](../assets/images/kazirangaflood.png)
